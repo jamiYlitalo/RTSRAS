@@ -19,6 +19,9 @@
     <ClCompile Include="D:\AAKOODIoma\RTSRAS\src\CsvWriter.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="D:\AAKOODIoma\RTSRAS\src\Metrics.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <CustomBuild Include="D:\AAKOODIoma\RTSRAS\CMakeLists.txt" />

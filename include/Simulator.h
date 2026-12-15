@@ -6,6 +6,7 @@
 #include "TrafficGenerator.h"
 #include "IAllocator.h"
 #include "CsvWriter.h"
+#include "Metrics.h"
 
 class Simulator
 {
@@ -27,4 +28,6 @@ private:
     double totalCapacity_;
 
     CsvWriter csvWriter_;
+
+    Metrics metrics_;
 };

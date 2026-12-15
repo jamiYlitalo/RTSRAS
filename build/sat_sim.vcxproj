@@ -378,6 +378,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClCompile Include="D:\AAKOODIoma\RTSRAS\src\ProportionalAllocator.cpp" />
     <ClCompile Include="D:\AAKOODIoma\RTSRAS\src\Simulator.cpp" />
     <ClCompile Include="D:\AAKOODIoma\RTSRAS\src\CsvWriter.cpp" />
+    <ClCompile Include="D:\AAKOODIoma\RTSRAS\src\Metrics.cpp" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>

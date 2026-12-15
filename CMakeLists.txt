@@ -20,6 +20,7 @@ add_executable(
     src/ProportionalAllocator.cpp
     src/Simulator.cpp
     src/CsvWriter.cpp
+    src/Metrics.cpp
 )
 
 # Header files

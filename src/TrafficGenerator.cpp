@@ -14,7 +14,7 @@ void TrafficGenerator::updateDemands(
 {
     for (auto& beam : beams)
     {
-        const double baseDemand = 100.0;
+        const double baseDemand = beam.getBaseDemand();
 
         const double wave =
             30.0 *

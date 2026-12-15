@@ -25,6 +25,13 @@ void Simulator::run(int durationSeconds)
             beams_,
             totalCapacity_);
 
+        double utilization = metrics_.calculateUtilization(
+            beams_,
+            totalCapacity_);
+
+        double averageSatisfaction = metrics_.calculateAverageSatisfaction(
+            beams_);
+
         std::cout
             << "\n=== Time "
             << t
@@ -44,6 +51,16 @@ void Simulator::run(int durationSeconds)
                 << "  Allocation: "
                 << beam.getAllocation()
                 << " Mbps\n";
+
+            std::cout
+                << "\nUtilization: "
+                << utilization * 100.0
+                << "%\n";
+
+            std::cout
+                << "Average Satisfaction: "
+                << averageSatisfaction * 100.0
+                << "%\n";
         }
     }
 }

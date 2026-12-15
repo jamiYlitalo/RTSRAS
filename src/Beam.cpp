@@ -3,11 +3,13 @@
 Beam::Beam(int id,
            const std::string& name,
            double latitude,
-           double longitude)
+           double longitude,
+           double baseDemand)
     : id_(id),
       name_(name),
       latitude_(latitude),
       longitude_(longitude),
+      baseDemand_(baseDemand),
       demand_(0.0),
       allocation_(0.0)
 {
@@ -36,6 +38,11 @@ double Beam::getLongitude() const
 double Beam::getDemand() const
 {
     return demand_;
+}
+
+double Beam::getBaseDemand() const
+{
+    return baseDemand_;
 }
 
 double Beam::getAllocation() const

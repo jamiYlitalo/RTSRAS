@@ -8,7 +8,8 @@ public:
     Beam(int id,
          const std::string& name,
          double latitude,
-         double longitude);
+         double longitude,
+         double baseDemand);
 
     int getId() const;
     const std::string& getName() const;
@@ -18,6 +19,8 @@ public:
 
     double getDemand() const;
     double getAllocation() const;
+
+    double getBaseDemand() const;
 
     void setDemand(double demand);
     void setAllocation(double allocation);
@@ -32,4 +35,6 @@ private:
 
     double demand_;
     double allocation_;
+
+    double baseDemand_;
 };
