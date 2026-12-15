@@ -1,0 +1,3 @@
+D:/AAKOODIoma/RTSRAS/build/CMakeFiles/sat_sim.dir
+D:/AAKOODIoma/RTSRAS/build/CMakeFiles/ALL_BUILD.dir
+D:/AAKOODIoma/RTSRAS/build/CMakeFiles/ZERO_CHECK.dir
