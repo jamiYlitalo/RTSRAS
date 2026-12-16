@@ -13,4 +13,7 @@ public:
 
     double calculateAverageSatisfaction(
         const std::vector<Beam>& beams) const;
+
+    double calculateJainFairness(
+        const std::vector<Beam>& beams) const;
 };

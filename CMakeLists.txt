@@ -21,6 +21,7 @@ add_executable(
     src/Simulator.cpp
     src/CsvWriter.cpp
     src/Metrics.cpp
+    src/MaxMinAllocator.cpp
 )
 
 # Header files

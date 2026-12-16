@@ -29,8 +29,9 @@ void Simulator::run(int durationSeconds)
             beams_,
             totalCapacity_);
 
-        double averageSatisfaction = metrics_.calculateAverageSatisfaction(
-            beams_);
+        double averageSatisfaction = metrics_.calculateAverageSatisfaction(beams_);
+            
+        double fairness = metrics_.calculateJainFairness(beams_);
 
         std::cout
             << "\n=== Time "
@@ -42,25 +43,12 @@ void Simulator::run(int durationSeconds)
             csvWriter_.writeRow(
                 t,
                 beam);
-            std::cout
-                << beam.getName()
-                << "\n"
-                << "  Demand: "
-                << beam.getDemand()
-                << " Mbps\n"
-                << "  Allocation: "
-                << beam.getAllocation()
-                << " Mbps\n";
-
-            std::cout
-                << "\nUtilization: "
-                << utilization * 100.0
-                << "%\n";
-
-            std::cout
-                << "Average Satisfaction: "
-                << averageSatisfaction * 100.0
-                << "%\n";
         }
+
+        csvWriter_.writeMetricsRow(
+            t,
+            utilization,
+            averageSatisfaction,
+            fairness);
     }
 }
